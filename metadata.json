@@ -1,0 +1,6 @@
+{
+  "name": "Chapel of Grace and Knowledge",
+  "description": "The official website of the Chapel of Grace and Knowledge (CGK), an Anglican church dedicated to growing in faith and service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
